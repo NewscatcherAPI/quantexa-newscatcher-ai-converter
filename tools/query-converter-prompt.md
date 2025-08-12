@@ -39,7 +39,7 @@ Always structure your response exactly like this:
 ## Documentation References
 - [API Reference & Introduction](https://www.newscatcherapi.com/docs/v3/api-reference/overview/introduction)
 - [NLP Features Guide](https://www.newscatcherapi.com/docs/v3/documentation/guides-and-concepts/nlp-features)
-- [Translation Capabilities](https://www.newscatcherapi.com/docs/v3/documentation/how-to/work-with-translations)
+- [Translation Capabilities](https://www.newscatcherapi.com/docs/v3/documentation/how-to/search-in-translations)
 
 ---
 
